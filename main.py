@@ -2,21 +2,21 @@
 """Bitcoin Price Call entry: writes one <=280-char BTC/USD forecast.
 
 Forecast: BTC/USD at 21:00 WIB (14:00 UTC) on 5 December 2026.
-Basis (2026-12-04 ~03:34 UTC snapshot): BTC $52,562 after the Dec 3 crash
-flushed $1.8B of longs into a held $50,900 low; IBIT took in $221M, ending
-10 days of ETF outflows; Dec 4 printed a higher low near $51,800. Path:
-relief retest toward the $55,700 breakdown shelf, stalling midway at
-$53,850 under the 91%-priced Dec 9 Fed hike overhang.
+Basis (2026-12-05 11:43 UTC snapshot): BTC $43,811 after Dec 4 broke
+$50,000 and flushed $3.91B of liquidations into a $42,000 low; payrolls
+fell 6,000 against +90,000 expected and spot ETFs bled $1.25B in two
+days. Path: forced selling climaxed, thin Saturday books lift price
+toward Friday's $45,500 close, stalling under $46,000 at $44,850.
 """
 
 import os
 
 TEXT = (
-    "$53,850 at 14:00 UTC, 5 Dec. Dec 3 flushed $1.8B of longs into a held "
-    "$50,900 low; IBIT took $221M, ending 10 days of ETF outflows. "
-    "Leverage cleared, higher low at $51,800: a relief retest toward "
-    "$55,700 stalls midway. Hot payroll or a close below $50,800 flips "
-    "this to $48,000."
+    "$44,850 at 14:00 UTC, 5 Dec. Payrolls fell 6,000; Dec 4 flushed "
+    "$3.91B in liquidations to $42,000, IBIT leading a $1.25B two-day "
+    "ETF bleed. Flush done, thin Saturday books: a bounce toward "
+    "Friday's $45,500 close stalls under $46,000. Below $42,000, "
+    "margin calls open $39,000."
 )
 
 MAX_CHARS = 280

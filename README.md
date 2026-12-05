@@ -8,12 +8,12 @@ Entry for the make.fun bounty "Bitcoin Price Call: One Number, One Case":
 one forecast of at most 280 characters naming a BTC/USD price for
 21:00 WIB (14:00 UTC) on 5 December 2026, with the reasoning behind it.
 
-The call: **$53,850**. After the Dec 3 crash flushed $1.8B of longs into a
-held $50,900 low and IBIT took in $221M (ending 10 days of ETF outflows),
-cleared leverage plus a higher low near $51,800 point to a relief retest
-toward the $55,700 breakdown shelf, stalling midway under the
-91%-priced Dec 9 Fed hike overhang. A hot Dec 4 payroll print or a close
-below $50,800 flips the call to $48,000.
+The call: **$44,850** (refreshed 5 Dec, 11:43 UTC snapshot: BTC $43,811).
+Payrolls fell 6,000 against +90,000 expected; Dec 4 flushed $3.91B in
+liquidations to a $42,000 low while spot ETFs bled $1.25B in two days
+(IBIT leading). With forced selling climaxed and Saturday books thin, a
+bounce toward Friday's $45,500 close stalls under $46,000. A break below
+$42,000 trips margin calls toward $39,000.
 
 ## Run
 
